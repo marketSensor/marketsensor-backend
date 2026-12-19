@@ -1,0 +1,671 @@
+{
+ "generated": "2026-12-19T06:16:13Z",
+ "python": "3.12.16",
+ "versions": {
+  "yfinance": "1.9.0",
+  "pandas": "2.2.3",
+  "numpy": "2.1.3",
+  "requests": "2.32.3",
+  "curl_cffi": "0.17.1"
+ },
+ "secrets_present": {
+  "FRED_API_KEY": true,
+  "SMTP_USER": false,
+  "SMTP_PASSWORD": false,
+  "ALERT_EMAILS": false,
+  "BITBO_API_KEY": false,
+  "ANTHROPIC_API_KEY": false,
+  "GEMINI_API_KEY": true,
+  "SEC_CONTACT": true
+ },
+ "probes": [
+  {
+   "host": "api.alternative.me",
+   "status": 200
+  },
+  {
+   "host": "api.blockchain.info",
+   "status": 200
+  },
+  {
+   "host": "api.coingecko.com",
+   "status": 404
+  },
+  {
+   "host": "api.stlouisfed.org",
+   "error": "ReadTimeout: HTTPSConnectionPool(host='www.stlouisfed.org', port=443): Read timed out. (read timeout=12)"
+  },
+  {
+   "host": "bitbo.io",
+   "status": 200
+  },
+  {
+   "host": "cdn.cboe.com",
+   "status": 403
+  },
+  {
+   "host": "charts.bitbo.io",
+   "status": 200
+  },
+  {
+   "host": "fapi.binance.com",
+   "status": 451
+  },
+  {
+   "host": "fc.yahoo.com",
+   "status": 404
+  },
+  {
+   "host": "itunes.apple.com",
+   "status": 200
+  },
+  {
+   "host": "query1.finance.yahoo.com",
+   "status": 200
+  },
+  {
+   "host": "www.aaii.com",
+   "status": 403
+  },
+  {
+   "host": "www.cboe.com",
+   "status": 200
+  },
+  {
+   "host": "www.econ.yale.edu",
+   "error": "ConnectionError: HTTPSConnectionPool(host='www.econ.yale.edu', port=443): Max retries exceeded with url: / (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fd931221670>:"
+  },
+  {
+   "host": "www.multpl.com",
+   "error": "ConnectionError: HTTPSConnectionPool(host='www.multpl.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fd9312273e0>: Fa"
+  },
+  {
+   "host": "www.okx.com",
+   "status": 200
+  }
+ ],
+ "bitbo": [
+  {
+   "endpoint": "mvrv-z-score",
+   "status": 401,
+   "content_type": "application/json",
+   "limit_headers": {},
+   "body": "{\"detail\":\"Unauthorized\"}",
+   "json_type": "dict",
+   "json_keys": [
+    "detail"
+   ],
+   "rows": null,
+   "last_row": null
+  },
+  {
+   "endpoint": "nupl-ratio",
+   "status": 401,
+   "content_type": "application/json",
+   "limit_headers": {},
+   "body": "{\"detail\":\"Unauthorized\"}",
+   "json_type": "dict",
+   "json_keys": [
+    "detail"
+   ],
+   "rows": null,
+   "last_row": null
+  },
+  {
+   "endpoint": "sopr",
+   "status": 401,
+   "content_type": "application/json",
+   "limit_headers": {},
+   "body": "{\"detail\":\"Unauthorized\"}",
+   "json_type": "dict",
+   "json_keys": [
+    "detail"
+   ],
+   "rows": null,
+   "last_row": null
+  }
+ ],
+ "candidates": [
+  {
+   "name": "FRED T10Y2Y",
+   "status": 200,
+   "sample": [
+    "2026-12-18",
+    "0.17"
+   ]
+  },
+  {
+   "name": "FRED T10Y3M",
+   "status": 200,
+   "sample": [
+    "2026-12-18",
+    "0.56"
+   ]
+  },
+  {
+   "name": "FRED BAMLH0A0HYM2",
+   "status": 200,
+   "sample": [
+    "2026-12-17",
+    "3.71"
+   ]
+  },
+  {
+   "name": "FRED BAA10Y",
+   "status": 200,
+   "sample": [
+    "2026-12-17",
+    "1.59"
+   ]
+  },
+  {
+   "name": "FRED STLFSI4",
+   "status": 200,
+   "sample": [
+    "2026-12-11",
+    "-0.2243"
+   ]
+  },
+  {
+   "name": "FRED NFCI",
+   "status": 200,
+   "sample": [
+    "2026-12-11",
+    "-0.433"
+   ]
+  },
+  {
+   "name": "FRED SAHMREALTIME",
+   "status": 200,
+   "sample": [
+    "2026-11-01",
+    "-0.03"
+   ]
+  },
+  {
+   "name": "FRED VIXCLS",
+   "status": 200,
+   "sample": [
+    "2026-12-17",
+    "20.38"
+   ]
+  },
+  {
+   "name": "FRED T10YIE",
+   "status": 200,
+   "sample": [
+    "2026-12-18",
+    "2.14"
+   ]
+  },
+  {
+   "name": "FRED UNRATE",
+   "status": 200,
+   "sample": [
+    "2026-11-01",
+    "4"
+   ]
+  },
+  {
+   "name": "FRED ICSA",
+   "status": 200,
+   "sample": [
+    "2026-12-12",
+    "181000"
+   ]
+  },
+  {
+   "name": "FRED UMCSENT",
+   "status": 200,
+   "sample": [
+    "2026-11-01",
+    "51.5"
+   ]
+  },
+  {
+   "name": "FRED WALCL",
+   "status": 200,
+   "sample": [
+    "2026-12-16",
+    "6749679"
+   ]
+  },
+  {
+   "name": "FRED RRPONTSYD",
+   "status": 200,
+   "sample": [
+    "2026-12-18",
+    "0.468"
+   ]
+  },
+  {
+   "name": "FRED DTWEXBGS",
+   "status": 200,
+   "sample": [
+    "2026-12-11",
+    "125.1602"
+   ]
+  },
+  {
+   "name": "FRED M2SL",
+   "status": 200,
+   "sample": [
+    "2026-10-01",
+    "23532.8"
+   ]
+  },
+  {
+   "name": "FRED WILL5000PRFC",
+   "status": 400,
+   "sample": "Bad Request.  The series does not exist."
+  },
+  {
+   "name": "FRED GDP",
+   "status": 200,
+   "sample": [
+    "2026-07-01",
+    "33056.203"
+   ]
+  },
+  {
+   "name": "FRED FEDFUNDS",
+   "status": 200,
+   "sample": [
+    "2026-11-01",
+    "3.88"
+   ]
+  },
+  {
+   "name": "FRED CPIAUCSL (14 dernières, avec trous)",
+   "status": 200,
+   "sample": [
+    [
+     "2026-11-01",
+     "337.196"
+    ],
+    [
+     "2026-10-01",
+     "337.476"
+    ],
+    [
+     "2026-09-01",
+     "336.298"
+    ],
+    [
+     "2026-08-01",
+     "334.131"
+    ],
+    [
+     "2026-07-01",
+     "332.813"
+    ],
+    [
+     "2026-06-01",
+     "332.568"
+    ],
+    [
+     "2026-05-01",
+     "333.979"
+    ],
+    [
+     "2026-04-01",
+     "332.407"
+    ],
+    [
+     "2026-03-01",
+     "330.293"
+    ],
+    [
+     "2026-02-01",
+     "327.460"
+    ],
+    [
+     "2026-01-01",
+     "326.588"
+    ],
+    [
+     "2025-12-01",
+     "326.031"
+    ],
+    [
+     "2025-11-01",
+     "325.063"
+    ],
+    [
+     "2025-10-01",
+     "."
+    ]
+   ]
+  },
+  {
+   "name": "CoinMetrics CapMVRVCur",
+   "status": 200,
+   "sample": "0.918760196924459029"
+  },
+  {
+   "name": "CoinMetrics CapRealUSD",
+   "status": 403,
+   "parse_error": "KeyError: 'data'; début='{\"error\":{\"type\":\"forbidden\",\"message\":\"Requested metric \\'CapRealUSD\\' with frequency \\'1d\\' for asset \\'btc\\' is not availab'"
+  },
+  {
+   "name": "CoinMetrics CapMrktCurUSD",
+   "status": 200,
+   "sample": "920419868981.194583000492428782"
+  },
+  {
+   "name": "CoinMetrics NVTAdj",
+   "status": 403,
+   "parse_error": "KeyError: 'data'; début='{\"error\":{\"type\":\"forbidden\",\"message\":\"Requested metric \\'NVTAdj\\' with frequency \\'1d\\' for asset \\'btc\\' is not available w'"
+  },
+  {
+   "name": "CoinMetrics NVTAdj90",
+   "status": 403,
+   "parse_error": "KeyError: 'data'; début='{\"error\":{\"type\":\"forbidden\",\"message\":\"Requested metric \\'NVTAdj90\\' with frequency \\'1d\\' for asset \\'btc\\' is not available'"
+  },
+  {
+   "name": "CoinMetrics AdrActCnt",
+   "status": 200,
+   "sample": "671557"
+  },
+  {
+   "name": "CoinMetrics TxCnt",
+   "status": 200,
+   "sample": "282593"
+  },
+  {
+   "name": "CoinMetrics TxTfrValAdjUSD",
+   "status": 403,
+   "parse_error": "KeyError: 'data'; début='{\"error\":{\"type\":\"forbidden\",\"message\":\"Requested metric \\'TxTfrValAdjUSD\\' with frequency \\'1d\\' for asset \\'btc\\' is not ava'"
+  },
+  {
+   "name": "CoinMetrics HashRate",
+   "status": 200,
+   "sample": "789985162.289630734008193042372667438856"
+  },
+  {
+   "name": "CoinMetrics SplyCur",
+   "status": 200,
+   "sample": "20127154.19230762"
+  },
+  {
+   "name": "CoinMetrics SplyAct1yr",
+   "status": 403,
+   "parse_error": "KeyError: 'data'; début='{\"error\":{\"type\":\"forbidden\",\"message\":\"Requested metric \\'SplyAct1yr\\' with frequency \\'1d\\' for asset \\'btc\\' is not availab'"
+  },
+  {
+   "name": "CoinMetrics FeeTotUSD",
+   "status": 403,
+   "parse_error": "KeyError: 'data'; début='{\"error\":{\"type\":\"forbidden\",\"message\":\"Requested metric \\'FeeTotUSD\\' with frequency \\'1d\\' for asset \\'btc\\' is not availabl'"
+  },
+  {
+   "name": "CoinMetrics IssTotUSD",
+   "status": 200,
+   "sample": "16863031.079502155625"
+  },
+  {
+   "name": "CoinMetrics RevUSD",
+   "status": 403,
+   "parse_error": "KeyError: 'data'; début='{\"error\":{\"type\":\"forbidden\",\"message\":\"Requested metric \\'RevUSD\\' with frequency \\'1d\\' for asset \\'btc\\' is not available w'"
+  },
+  {
+   "name": "CoinMetrics CapMVRVFF",
+   "status": 403,
+   "parse_error": "KeyError: 'data'; début='{\"error\":{\"type\":\"forbidden\",\"message\":\"Requested metric \\'CapMVRVFF\\' with frequency \\'1d\\' for asset \\'btc\\' is not availabl'"
+  },
+  {
+   "name": "CoinMetrics ROI30d",
+   "status": 200,
+   "sample": "-27.293350043577686"
+  },
+  {
+   "name": "CoinMetrics SOPR",
+   "status": 403,
+   "parse_error": "KeyError: 'data'; début='{\"error\":{\"type\":\"forbidden\",\"message\":\"Requested metric \\'SOPR\\' with frequency \\'1d\\' for asset \\'btc\\' is not available wit'"
+  },
+  {
+   "name": "DefiLlama stablecoins",
+   "status": 200,
+   "sample": {
+    "n": 492
+   }
+  },
+  {
+   "name": "OKX funding rate BTC",
+   "status": 200,
+   "sample": "0.0000436780807583"
+  },
+  {
+   "name": "OKX open interest BTC",
+   "status": 200,
+   "sample": "1485070781.55580583917895"
+  },
+  {
+   "name": "OKX long/short ratio",
+   "status": 200,
+   "sample": [
+    "1797609600000",
+    "2.24"
+   ]
+  },
+  {
+   "name": "Blockchain.com revenu mineurs",
+   "status": 503,
+   "parse_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0); début='<html>\\r\\n<head><title>503 Service Temporarily Unavailable</title></head>\\r\\n<body>\\r\\n<center><h1>503 Service Temporarily Una'"
+  },
+  {
+   "name": "Mempool.space hashrate",
+   "status": 200,
+   "sample": 952299298015938700000
+  },
+  {
+   "name": "CNN Fear & Greed",
+   "status": 200,
+   "sample": {
+    "score": 40.4285714285714,
+    "rating": "fear",
+    "timestamp": "2026-12-18T23:59:51+00:00",
+    "previous_close": 32.0285714285714,
+    "previous_1_week": 27.8,
+    "previous_1_month": 29.8857142857143,
+    "previous_1_year": 42.371428571428574
+   }
+  },
+  {
+   "name": "Stooq S&P 500 (CSV)",
+   "status": 404,
+   "sample": "<meta charset=utf-8><title>Stooq</title><center style=font-family:arial;margin-top:50px><p><a href=/><img src=//static.stooq.com/stooq.svg h"
+  },
+  {
+   "name": "NY Fed probabilité récession",
+   "status": 200,
+   "sample": {
+    "octets": 139264,
+    "type": "application/vnd.ms-excel"
+   }
+  },
+  {
+   "name": "Treasury taux (CSV)",
+   "status": 200,
+   "sample": "Date,\"1 Mo\",\"1.5 Month\",\"2 Mo\",\"3 Mo\",\"4 Mo\",\"6 Mo\",\"1 Yr\",\"2 Yr\",\"3 Yr\",\"5 Yr\",\"7 Yr\",\"10 Yr\",\"20 Yr\",\"30 Yr\"\n12/18/2026,4.31,4.35,4.44,4.42,4.52,4.61,4.74,4.81,4.82,4.82,4.88,4.98,5.41,5.37\n12/17/20"
+  },
+  {
+   "name": "multpl Shiller PE",
+   "error": "ConnectionError: HTTPSConnectionPool(host='www.multpl.com', port=443): Max retries exceeded with url: /shiller-pe (Caused by NewConnectionError('<urllib3.connection.HTTPSConnect"
+  },
+  {
+   "name": "multpl S&P 500 PE",
+   "error": "ConnectionError: HTTPSConnectionPool(host='www.multpl.com', port=443): Max retries exceeded with url: /s-p-500-pe-ratio (Caused by NewConnectionError('<urllib3.connection.HTTPSC"
+  },
+  {
+   "name": "Shiller ie_data.xls (Yale)",
+   "status": 200,
+   "sample": {
+    "octets": 1628672,
+    "type": "application/vnd.ms-excel"
+   }
+  },
+  {
+   "name": "Shiller ie_data.xls (miroir)",
+   "status": 200,
+   "sample": {
+    "octets": 1623552,
+    "type": "application/vnd.ms-excel"
+   }
+  },
+  {
+   "name": "yfinance ^VIX3M",
+   "rows": 21,
+   "last": 20.29
+  },
+  {
+   "name": "yfinance ^SKEW",
+   "rows": 21,
+   "last": 147.39
+  },
+  {
+   "name": "yfinance ^VVIX",
+   "rows": 21,
+   "last": 87.58
+  },
+  {
+   "name": "yfinance ^TNX",
+   "rows": 22,
+   "last": 4.979
+  },
+  {
+   "name": "yfinance ^IRX",
+   "rows": 22,
+   "last": 4.29
+  },
+  {
+   "name": "yfinance ^FVX",
+   "rows": 22,
+   "last": 4.818
+  },
+  {
+   "name": "yfinance ^TYX",
+   "rows": 22,
+   "last": 5.372
+  },
+  {
+   "name": "yfinance HYG",
+   "rows": 21,
+   "last": 76.04
+  },
+  {
+   "name": "yfinance LQD",
+   "rows": 21,
+   "last": 103.2
+  },
+  {
+   "name": "yfinance IEF",
+   "rows": 21,
+   "last": 90.95
+  },
+  {
+   "name": "yfinance TLT",
+   "rows": 21,
+   "last": 80.34
+  },
+  {
+   "name": "yfinance RSP",
+   "rows": 21,
+   "last": 215.04
+  },
+  {
+   "name": "yfinance SPY",
+   "rows": 21,
+   "last": 727.39
+  },
+  {
+   "name": "yfinance XLY",
+   "rows": 21,
+   "last": 117.67
+  },
+  {
+   "name": "yfinance XLP",
+   "rows": 21,
+   "last": 89.14
+  },
+  {
+   "name": "yfinance ^RUT",
+   "rows": 21,
+   "last": 2687.17
+  },
+  {
+   "name": "yfinance ^STOXX50E",
+   "rows": 23,
+   "last": 6120.59
+  },
+  {
+   "name": "yfinance ^FCHI",
+   "rows": 23,
+   "last": 8154.31
+  },
+  {
+   "name": "yfinance EURUSD=X",
+   "rows": 24,
+   "last": 1.067
+  },
+  {
+   "name": "yfinance BTC-USD",
+   "rows": 30,
+   "last": 46944.621
+  },
+  {
+   "name": "yfinance GLD",
+   "rows": 21,
+   "last": 333.99
+  },
+  {
+   "name": "yfinance ^MOVE",
+   "rows": 21,
+   "last": 87.04
+  },
+  {
+   "name": "durée du test (s)",
+   "sample": 24
+  }
+ ],
+ "log_lines_total": 42,
+ "log": [
+  "[scrape] CAPE: HTTPSConnectionPool(host='www.multpl.com', port=443): Max retries exceeded with url: /shiller-pe (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fd9218367b0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
+  "[shiller] téléchargement du classeur…",
+  "[shiller] CAPE lu : 30.8",
+  "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.",
+  "  warnings.warn(\"'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.\", DeprecationWarning)",
+  "[bourse] P/E: trailing_pe indisponible",
+  "[CBOE] Put/Call: could not convert string to float: '<Error><Code>AccessDenied</Code><Message>Access Denied</Message></Error>'",
+  "[CBOE] Put/Call fallback: Error tokenizing data. C error: Expected 1 fields in line 14, saw 137",
+  "[etf] CW8.PA: cannot convert float NaN to integer",
+  "[etf] ESE.PA: cannot convert float NaN to integer",
+  "[etf] PAEEM.PA: cannot convert float NaN to integer",
+  "[etf] PAASI.PA: cannot convert float NaN to integer",
+  "[scrape] CAPE: HTTPSConnectionPool(host='www.multpl.com', port=443): Max retries exceeded with url: /shiller-pe (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fd9211bef00>: Failed to establish a new connection: [Errno 111] Connection refused'))",
+  "[Bitbo] mvrv-z-score: HTTP 401 '{\"detail\":\"Unauthorized\"}' — aucune clé BITBO_API_KEY définie",
+  "[Bitbo] nupl-ratio: HTTP 401 '{\"detail\":\"Unauthorized\"}' — aucune clé BITBO_API_KEY définie",
+  "[Bitbo] sopr: HTTP 401 '{\"detail\":\"Unauthorized\"}' — aucune clé BITBO_API_KEY définie",
+  "[Bitbo] puell-multiple: HTTP 401 '{\"detail\":\"Unauthorized\"}' — aucune clé BITBO_API_KEY définie",
+  "[Bitbo] cdd: HTTP 401 '{\"detail\":\"Unauthorized\"}' — aucune clé BITBO_API_KEY définie",
+  "[Bitbo] nvt: HTTP 401 '{\"detail\":\"Unauthorized\"}' — aucune clé BITBO_API_KEY définie",
+  "[Bitbo] monthly-rsi: HTTP 401 '{\"detail\":\"Unauthorized\"}' — aucune clé BITBO_API_KEY définie",
+  "[Bitbo] mayer-multiple: HTTP 401 '{\"detail\":\"Unauthorized\"}' — aucune clé BITBO_API_KEY définie",
+  "[log:yfinance] $HYPE-USD: No data found, symbol may be delisted",
+  "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pytrends/request.py:260: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, ",
+  "  df = df.fillna(False)",
+  "[build] 145 indicateurs frais en 21s",
+  "[build] signaux : {'bourse': 'neutral', 'crypto': 'neutral', 'matieres': 'sell'}  changements : aucun",
+  "/home/runner/work/marketsensor-backend/marketsensor-backend/indicators.py:1524: FutureWarning: The default fill_method='pad' in DataFrame.pct_change is deprecated and will be removed in a future version. Either fill in any non-leading NA values prior to calling pct_change or specify 'fill_method=Non",
+  "  df   = pd.DataFrame(prices).pct_change().dropna()",
+  "[corr] Matrice 6×6 calculée depuis _PRICE_STORE",
+  "[div] 2 divergence(s) sur 18 actifs",
+  "[backtest] 36 résultats sur 18 actifs",
+  "[niveaux] hype : repli sur Hyperliquid",
+  "[niveaux] 6 actifs : ['btc', 'eth', 'gold', 'hype', 'sol', 'spx']",
+  "[suivi] 63 jours enregistrés, signaux évalués : {'1m': 95, '3m': 0, '6m': 0, '12m': 0}",
+  "[buffett] comptes 2026-09-30 : liquidités 377435000000.0, flux {'depuis_debut_annee': {'mois': 9, 'achats': 41771000000.0, 'ventes': 30572000000.0, 'rachats': 13757000000.0}, 'meme_periode_annee_precedente': {'achats': 13447000000.0, 'ventes': 24046000000.0, 'rachats': None}, 'trimestre': {'achats':",
+  "[buffett] 30 positions, 304 Md$, trimestre 2026-09-30",
+  "[pelosi] données récentes : conservées",
+  "[analyste] analyse IA encore valable (aucun signal changé) : conservée"
+ ]
+}
